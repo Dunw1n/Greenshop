@@ -1,0 +1,68 @@
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding-left: var(--container-padding-mobile);
+  padding-right: var(--container-padding-mobile);
+  height: 100dvh;
+}
+
+@media (min-width: 576px) {
+  .container {
+    padding-left: var(--container-padding-sm);
+    padding-right: var(--container-padding-sm);
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--container-padding-md);
+    padding-right: var(--container-padding-md);
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    padding-left: var(--container-padding-lg);
+    padding-right: var(--container-padding-lg);
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    padding-left: var(--container-padding-xl);
+    padding-right: var(--container-padding-xl);
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    padding-left: var(--container-padding-xxl);
+    padding-right: var(--container-padding-xxl);
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    padding-left: var(--container-padding-1440);
+    padding-right: var(--container-padding-1440);
+    max-width: var(--container-max-width);
+  }
+}
+
+@media (min-width: 1920px) {
+  .container {
+    padding-left: var(--container-padding-1920);
+    padding-right: var(--container-padding-1920);
+    max-width: 1920px; /* Увеличиваем максимальную ширину для больших экранов */
+  }
+}
+
+@media (min-width: 2560px) {
+  .container {
+    padding-left: var(--container-padding-2560);
+    padding-right: var(--container-padding-2560);
+    max-width: 2560px;
+  }
+}

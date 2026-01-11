@@ -1,0 +1,58 @@
+:root {
+  --design-width: 1440px;
+  --design-padding: 120px;
+  --design-content-width: calc(var(--design-width) - var(--design-padding) * 2); /* 1200px */
+  
+  --container-padding-mobile: 1rem;
+  --container-padding-tablet: 1.5rem;
+  --container-padding-laptop: 2rem;
+  --container-padding-desktop: 2.5rem;
+  --container-padding-wide: 3rem;
+  
+  --container-max-width: 1440px;
+  
+  --container-padding-xs: 0.75rem;    /* < 576px */
+  --container-padding-sm: 1rem;       /* 576px - 767px */
+  --container-padding-md: 1.5rem;     /* 768px - 991px */
+  --container-padding-lg: 2rem;       /* 992px - 1199px */
+  
+  --container-padding-xl: calc(120px * 0.7); /* ~84px для промежуточных */
+  
+  --container-padding-xxl: calc(120px * 0.9); /* ~108px */
+  
+  --container-padding-1440: 120px;
+  
+  --container-padding-1920: 160px; /* 120px * (1920/1440) ≈ 160px */
+  --container-padding-2xxl: var(--container-padding-1920);
+  
+  --container-padding-2560: 240px; 
+
+
+  --main-text-color: #3D3D3D;
+  --main-color-app: #46A358;
+}
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Cera Pro", sans-serif;
+}
+
+
+ul, ol {
+    list-style-type: none;
+}
+
+
+button {
+    outline: none;
+    border: none;
+}
+
+
+a {
+    text-decoration: none;
+}
