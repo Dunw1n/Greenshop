@@ -1,0 +1,38 @@
+.filter {
+       &-sizes {
+        display: flex;
+        flex-direction: column;
+        row-gap: 30px;
+        width: 100%;
+        margin-top: 20px;
+        padding-left: 12px;
+
+        &-item {
+            display: flex;
+            flex: 1;
+            justify-content: space-between;
+            cursor: pointer;
+
+            &:hover {
+               h4, p {
+                 color: var(--main-color-app);
+                //    display: none;
+                // font-weight: 500;
+                // animation: fade-in 1s;
+               }
+            }
+           
+            &__text {
+                font-size: 18px;
+                color: var(--main-text-color);
+                transition: 0.3s ease-in-out;
+            }
+            &__count {
+                font-size: 18px;
+                color: var(--main-text-color);
+                font-weight: 500;
+                transition: font-weight 0.3s ease-in-out;
+            }
+        }
+    }
+}

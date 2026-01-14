@@ -5,7 +5,6 @@
   margin: 0 auto;
   padding-left: var(--container-padding-mobile);
   padding-right: var(--container-padding-mobile);
-  height: 100dvh;
 }
 
 @media (min-width: 576px) {

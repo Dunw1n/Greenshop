@@ -1,3 +1,5 @@
 import { Logotype } from "./widget-icons/Logotype";
+import { Slider } from "./slider-main";
+import { Ranges } from "./range";
 
-export { Logotype } ;
+export { Logotype, Slider, Ranges } ;
