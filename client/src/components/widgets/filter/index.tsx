@@ -9,35 +9,33 @@ import "./index.scss";
 
 export const Filter = () => {
     return ( 
-        <aside className="filter">
-            <div className="container">
-                <div className="filter-wrapper">
-                    <h3 className="filter-title">Categories</h3>
+        <aside className="product-filter">
+                <div className="product-filter-wrapper">
+                    <h3 className="product-filter-title">Categories</h3>
 
-                    <ul className="filter-list">
+                    <ul className="product-filter-list">
                         {
                             Filters.map((item) => (
-                                <li className="filter-list-item" key={item.id}>
-                                    <p className="filter-list-item__text">{item.text_item}</p>
-                                    <h4 className="filter-list-item__count">({item.count})</h4>
+                                <li className="product-filter-list-item" key={item.id}>
+                                    <p className="product-filter-list-item__text">{item.text_item}</p>
+                                    <h4 className="product-filter-list-item__count">({item.count})</h4>
                                 </li>
                             ))
                         }
                     </ul>
 
-                    <h3 className="filter-subtitle">Price Range</h3>
+                    <h3 className="product-filter-subtitle">Price Range</h3>
                     <Ranges/>
 
-                    <h3 className="filter-subtitle">Size</h3>
+                    <h3 className="product-filter-subtitle">Size</h3>
                     <Size/>
 
                    
                 </div>
 
-              <div className="filter-banner">
-                        <img src={BannerFilter} className="filter-banner-img" alt="" />
-                    </div>
-            </div>
+                <div className="product-filter-banner">
+                    <img src={BannerFilter} className="product-filter-banner-img" alt="" />
+                </div>
         </aside>
     )
 }

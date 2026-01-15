@@ -8,8 +8,8 @@ export const Ranges = () => {
   const MAX = 10000;
 
   return (
-    <div className="filter-range">
-      <div className="filter-range-slider">
+    <div className="product-filter-range">
+      <div className="product-filter-range-slider">
         <Range
           step={100}
           min={MIN}
@@ -59,11 +59,11 @@ export const Ranges = () => {
           )}
         />
       </div>
-      <div className="filter-range-values">
-        <p className="filter-range-values__price">Price:</p>
-        <span className="filter-range-values__min">{values[0]} ₽</span>
+      <div className="product-filter-range-values">
+        <p className="product-filter-range-values__price">Price:</p>
+        <span className="product-filter-range-values__min">{values[0]} ₽</span>
         -
-        <span className="filter-range-values__max">{values[1]} ₽</span>
+        <span className="product-filter-range-values__max">{values[1]} ₽</span>
       </div>
     </div>
   );

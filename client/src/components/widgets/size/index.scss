@@ -1,4 +1,5 @@
-.filter {
+.product {
+    &-filter {
        &-sizes {
         display: flex;
         flex-direction: column;
@@ -14,12 +15,9 @@
             cursor: pointer;
 
             &:hover {
-               h4, p {
-                 color: var(--main-color-app);
-                //    display: none;
-                // font-weight: 500;
-                // animation: fade-in 1s;
-               }
+                h4, p {
+                    color: var(--main-color-app);
+                }
             }
            
             &__text {
@@ -35,4 +33,5 @@
             }
         }
     }
+}
 }
