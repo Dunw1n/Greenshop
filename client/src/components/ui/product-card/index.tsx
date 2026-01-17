@@ -1,212 +1,43 @@
-import { ArrowDown, Heart, Search, ShoppingCart } from "lucide-react";
+
 import "./index.scss";
 
-import ImageCard from "../../../assets/images/components-product/image-1.png";
+import { useProductStore } from "../../../store/useProductStore";
+import { useEffect } from "react";
+import { NavigationProduct, ProductItem, TopSort } from "../../widgets";
+import { PRODUCT_BASE_URL } from "../../../constants";
+
 
 export const ProductCard = () => {
+    const { data, loading, error, onResponseProduct } = useProductStore();
+
+    useEffect(() => {
+        onResponseProduct(PRODUCT_BASE_URL);
+    }, []);
+
+    if (loading) return <div>Загрузка...</div>;
+    if (error) return <div>Ошибка: {error}</div>;
+
+
+    const contentCard = loading ? null : data.map((product) => {
+        return (
+            <ProductItem 
+                id={product.id} 
+                img_product={product.img_product} 
+                name_product={product.name_product} 
+                price_product={product.price_product} 
+            />
+        )
+    });
+ 
     return (
         <div className="product-wrapper">
-            <div className="product-header">
-                <ul className="product-header-tabs">
-                    <li className="product-header-tabs__item">All Plants</li>
-                    <li className="product-header-tabs__item">New Arrivals</li>
-                    <li className="product-header-tabs__item">Sale</li>
-                </ul>
-
-                <div className="product-header-sort" >
-                    <p className="product-header-sort__text">Short by:</p>
-                    <div className="product-header-sort__sorted">
-                        <p className="product-header-sort__sorted_select">Default sorting</p>
-                        <ArrowDown />
-                    </div>
-                </div>
-            </div>
-
+            <TopSort/>
 
             <div className="product-cards">
-
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart/>
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-                <div className="product-cards-item">
-                    <div className="product-cards-item__image">
-                        <img src={ImageCard} alt="" />
-
-                        <div className="product-cards-item__panel" id="show-controls">
-                            <button className="product-cards-item__panel_btn">
-                                <ShoppingCart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Heart />
-                            </button>
-                            <button className="product-cards-item__panel_btn">
-                                <Search />
-                            </button>
-                        </div>
-                    </div>
-
-                    <h3 className="product-cards-item__name">Barberton Daisy</h3>
-                    <p className="product-cards-item__price">$119.00</p>
-                </div>
-
+                { contentCard }
             </div>
+
+            <NavigationProduct/>
         </div>          
     )
 }

@@ -1,23 +1,39 @@
 .product {
     &-filter {
      width: 20%;
+     position: relative;
+
+     @media (max-width: 1400px) {
+        width: 40%;
+     }
+     @media (max-width: 1200px) {
+        display: none;
+     }
     &-wrapper {
         display: flex;
-        width: 100%;
         column-gap: 20px;
         border-radius: 10px 10px 0px 0px;
         background-color: #FBFBFB;
-       
+        
         flex-direction: column;
         padding: 20px;
-        padding-bottom: 40px;
+        
+        
+        position: sticky;
+        width: 100%;
+        top: 0;
+        left: 0;
     }
 
 
     &-banner {
         width: 100%;
+        margin-top: 30px;
+      
         &-img {
             width: 100%;
+              border-radius: 20px;
+              object-fit: cover;
         }
     }
 

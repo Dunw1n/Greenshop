@@ -30,12 +30,12 @@ export const Filter = () => {
                     <h3 className="product-filter-subtitle">Size</h3>
                     <Size/>
 
-                   
+                    <div className="product-filter-banner">
+                        <img src={BannerFilter} className="product-filter-banner-img" alt="" />
+                    </div>
                 </div>
 
-                <div className="product-filter-banner">
-                    <img src={BannerFilter} className="product-filter-banner-img" alt="" />
-                </div>
+              
         </aside>
     )
 }
