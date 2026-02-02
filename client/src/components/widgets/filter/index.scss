@@ -4,7 +4,7 @@
      position: relative;
 
      @media (max-width: 1400px) {
-        width: 40%;
+        width: 30%;
      }
      @media (max-width: 1200px) {
         display: none;
@@ -68,12 +68,20 @@
                 font-size: 18px;
                 color: var(--main-text-color);
                 transition: 0.3s ease-in-out;
+
+                @media (max-width: 1400px) {
+                    font-size: 16px;
+                }
             }
             &__count {
                 font-size: 18px;
                 color: var(--main-text-color);
                 font-weight: 500;
                 transition: font-weight 0.3s ease-in-out;
+
+                @media (max-width: 1400px) {
+                    font-size: 16px;
+                }
             }
         }
     }

@@ -1,4 +1,4 @@
-import { ArrowDown } from "lucide-react"
+import { ArrowDown, LayoutDashboard } from "lucide-react"
 import "./index.scss";
 
 
@@ -17,6 +17,11 @@ export const TopSort = () => {
                     <p className="product-header-sort__sorted_select">Default sorting</p>
                     <ArrowDown />
                 </div>
+            </div>
+
+            <div className="product-header-dashboard mobile-dashboard">
+                <h3 className="product-header-dashboard__text">Sorting</h3>
+                <LayoutDashboard color="#3d3d3d" size={22}/>
             </div>
         </div>
     )

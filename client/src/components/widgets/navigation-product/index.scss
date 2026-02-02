@@ -3,12 +3,19 @@
         margin-top: 90px;
         width: 100%;
 
+        @media (max-width: 768px) {
+                margin-top: 30px;
+            }
+
         &-wrapper {
             width: 100%;
             display: flex;
             justify-content: flex-end;
             align-items: center;
             column-gap: 15px;
+            @media (max-width: 768px) {
+                justify-content: center;
+            }
         }
 
         &-arrow {
@@ -42,7 +49,11 @@
                 border: 1px solid #E5E5E5;
                 font-size: 18px;
                 transition: 0.3s ease-in-out;
-            cursor: pointer;
+                cursor: pointer;
+
+                @media (max-width: 768px) {
+                    font-size: 16px;
+                }
 
                 &:hover {
                     border: 1px solid var(--main-color-app);

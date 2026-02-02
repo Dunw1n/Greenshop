@@ -25,33 +25,33 @@
         row-gap: 50px;
         margin-top: 20px;
         @media (max-width: 1400px) {
-            grid-template-rows: repeat(2, 480px);
+              grid-template-columns: repeat(4, minmax(200px, 320px));
+            grid-template-rows: repeat(2, 360px);
         }
-        @media (max-width: 1200px) {
-            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-               row-gap: 30px;
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(3, minmax(230px, 320px));
+            row-gap: 30px;
+             grid-template-rows: repeat(2, 420px);
         }
         @media (max-width: 768px) {
-            grid-template-rows: repeat(2, 400px);
-            grid-template-columns: repeat(auto-fill, minmax(200px, 250px));
+            grid-template-rows: repeat(2, 350px);
+            grid-template-columns: repeat(3, minmax(150px, 250px));
             justify-content: center;
-            grid-auto-rows: 400px;
-              row-gap: 20px;
+            grid-auto-rows: 350px;
+            row-gap: 20px;
         }
         @media (max-width: 567px) {
             grid-template-columns: repeat(2, minmax(200px, 220px));
-            grid-template-rows: repeat(2, 350px);
-            grid-auto-rows: 350px;
-            
+            grid-template-rows: repeat(2, 320px);
+            grid-auto-rows: 320px;
+           
         }
         @media (max-width: 480px) {
-            grid-template-columns: repeat(1, 280px);
+            grid-template-columns: repeat(2, minmax(150px, 200px));
+             row-gap: 20px;
         }
-        @media (max-width: 400px) {
-            grid-template-columns: repeat(1, minmax(220px, 300px));
-            grid-template-rows: repeat(2, 340px);
-            grid-auto-rows: 340px;
-            row-gap: 0px;
+        @media (max-width: 370px) {
+           grid-template-columns: repeat(1, 230px);
         }
     }
 }
